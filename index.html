@@ -1,0 +1,2937 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reforma Casa | Reformas Integrales en Elda y Alicante</title>
+  <meta name="description" content="Empresa líder en reformas integrales, cocinas y baños en Elda y Alicante. Presupuestos gratuitos y personalizados en 24 horas. ¡Garantía de 10 años!">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Critical CSS Inline -->
+  <style>
+    /* VARIABLES DE DISEÑO (Colores y Estilos) */
+    :root {
+      --white: #ffffff;
+      --dark-gray: #1a1a1a;
+      --medium-gray: #555555;
+      --accent-orange: #E8651A;
+      --secondary-teal: #25A599;
+      --gold: #D4AF37;
+      --light-bg: #F9FAFB;
+      --error-red: #ba1a1a;
+      --error-bg: #ffdad6;
+      --border-color: #e5e7eb;
+      
+      --font-headings: 'Montserrat', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      
+      --shadow-sm: 0 2px 4px rgba(26, 26, 26, 0.05);
+      --shadow-md: 0 4px 10px rgba(26, 26, 26, 0.08);
+      --shadow-lg: 0 10px 25px rgba(26, 26, 26, 0.12);
+      
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --radius-full: 9999px;
+      
+      --transition-fast: 0.2s ease;
+      --transition-normal: 0.3s ease;
+      --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* RESET & BASE STYLES */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+    
+    body {
+      font-family: var(--font-body);
+      color: var(--dark-gray);
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-headings);
+      color: var(--dark-gray);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-fast);
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    button, input, textarea, select {
+      font-family: inherit;
+      font-size: inherit;
+      outline: none;
+      border: none;
+    }
+
+    /* Estilos de botones generales */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.875rem 1.75rem;
+      font-weight: 600;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: transform var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+      gap: 0.5rem;
+    }
+    
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+    
+    .btn:active {
+      transform: translateY(0);
+    }
+    
+    .btn-primary {
+      background-color: var(--accent-orange);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(232, 101, 26, 0.4);
+    }
+    
+    .btn-primary:hover {
+      background-color: #d15611;
+      box-shadow: 0 6px 20px rgba(232, 101, 26, 0.6);
+    }
+    
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--secondary-teal);
+      border: 2px solid var(--secondary-teal);
+    }
+    
+    .btn-secondary:hover {
+      background-color: var(--secondary-teal);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(37, 165, 153, 0.3);
+    }
+    
+    .btn-light {
+      background-color: var(--white);
+      color: var(--dark-gray);
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .btn-light:hover {
+      background-color: var(--light-bg);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* REUSABLE LAYOUTS */
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    
+    .section-padding {
+      padding: 80px 0;
+    }
+    
+    .section-title-wrapper {
+      text-align: center;
+      margin-bottom: 50px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .section-title {
+      font-size: 2.25rem;
+      margin-bottom: 1rem;
+      position: relative;
+      padding-bottom: 15px;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background-color: var(--accent-orange);
+      border-radius: var(--radius-full);
+    }
+    
+    .section-subtitle {
+      color: var(--medium-gray);
+      font-size: 1.125rem;
+    }
+
+    /* HEADER & NAVIGATION */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: background-color var(--transition-normal), box-shadow var(--transition-normal), padding var(--transition-normal);
+      padding: 24px 0;
+      background-color: transparent;
+    }
+    
+    .header.header-scrolled {
+      background-color: var(--white);
+      box-shadow: var(--shadow-sm);
+      padding: 14px 0;
+    }
+    
+    .header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--white);
+      transition: color var(--transition-normal);
+    }
+    
+    .logo i {
+      color: var(--accent-orange);
+    }
+    
+    .header.header-scrolled .logo {
+      color: var(--dark-gray);
+    }
+    
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+    
+    .nav-link {
+      font-weight: 600;
+      color: var(--white);
+      font-size: 0.95rem;
+      padding: 6px 0;
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--accent-orange);
+      transition: width var(--transition-fast);
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .header.header-scrolled .nav-link {
+      color: var(--dark-gray);
+    }
+    
+    .header.header-scrolled .nav-link:hover {
+      color: var(--accent-orange);
+    }
+    
+    .nav-cta-btn {
+      font-size: 0.9rem;
+      padding: 0.65rem 1.25rem;
+    }
+    
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      background: transparent;
+      border: none;
+      color: var(--white);
+      font-size: 1.5rem;
+      transition: color var(--transition-normal);
+    }
+    
+    .header.header-scrolled .hamburger {
+      color: var(--dark-gray);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.45)), url('assets/hero_bg.png') no-repeat center center/cover;
+      color: var(--white);
+      padding-top: 120px;
+    }
+    
+    .hero-content {
+      max-width: 750px;
+    }
+    
+    .hero h1 {
+      font-size: 3.5rem;
+      color: var(--white);
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+    
+    .hero h1 span {
+      color: var(--accent-orange);
+    }
+    
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 40px;
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.8;
+    }
+    
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 50px;
+      flex-wrap: wrap;
+    }
+    
+    .hero-trust-indicators {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .trust-item-icon {
+      font-size: 1.5rem;
+      color: var(--accent-orange);
+      background-color: rgba(255, 255, 255, 0.1);
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-full);
+      backdrop-filter: blur(5px);
+    }
+    
+    .trust-item-text {
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .trust-item-text span:first-child {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    
+    .trust-item-text span:last-child {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* CREDIBILITY SECTION (CONTADORES) */
+    .credibility {
+      background-color: var(--dark-gray);
+      color: var(--white);
+      padding: 50px 0;
+      border-bottom: 4px solid var(--accent-orange);
+    }
+    
+    .credibility-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+    
+    .counter-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .counter-number {
+      font-family: var(--font-headings);
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: var(--accent-orange);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    
+    .counter-label {
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* SERVICES SECTION */
+    .services {
+      background-color: var(--light-bg);
+    }
+    
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+    
+    .service-card {
+      background-color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px 30px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background-color: var(--secondary-teal);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-normal);
+    }
+    
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+    
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      background-color: rgba(37, 165, 153, 0.1);
+      color: var(--secondary-teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      border-radius: var(--radius-md);
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+    }
+    
+    .service-card:hover .service-icon {
+      background-color: var(--secondary-teal);
+      color: var(--white);
+    }
+    
+    .service-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+    
+    .service-card p {
+      color: var(--medium-gray);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    
+    .service-link {
+      font-weight: 600;
+      color: var(--secondary-teal);
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: auto;
+    }
+    
+    .service-link i {
+      transition: transform var(--transition-fast);
+    }
+    
+    .service-card:hover .service-link i {
+      transform: translateX(4px);
+    }
+
+    /* PROJECTS GALLERY SECTION */
+    .gallery {
+      background-color: var(--white);
+    }
+    
+    .gallery-filters {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    
+    .filter-btn {
+      background-color: var(--light-bg);
+      color: var(--medium-gray);
+      padding: 0.6rem 1.5rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      border: 1px solid var(--border-color);
+    }
+    
+    .filter-btn:hover {
+      background-color: var(--border-color);
+      color: var(--dark-gray);
+    }
+    
+    .filter-btn.active {
+      background-color: var(--accent-orange);
+      color: var(--white);
+      border-color: var(--accent-orange);
+      box-shadow: 0 4px 10px rgba(232, 101, 26, 0.3);
+    }
+    
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition-normal), opacity var(--transition-normal);
+    }
+    
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+    
+    .gallery-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(26, 26, 26, 0.85);
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition-normal);
+      padding: 20px;
+      text-align: center;
+      backdrop-filter: blur(3px);
+    }
+    
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+    
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+    
+    .gallery-icon {
+      width: 50px;
+      height: 50px;
+      background-color: var(--accent-orange);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      transform: translateY(15px);
+      transition: transform var(--transition-normal);
+    }
+    
+    .gallery-item:hover .gallery-icon {
+      transform: translateY(0);
+    }
+    
+    .gallery-overlay h4 {
+      color: var(--white);
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+      transform: translateY(15px);
+      transition: transform var(--transition-normal) 0.05s;
+    }
+    
+    .gallery-item:hover .gallery-overlay h4 {
+      transform: translateY(0);
+    }
+    
+    .gallery-overlay span {
+      font-size: 0.85rem;
+      color: var(--accent-orange);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transform: translateY(15px);
+      transition: transform var(--transition-normal) 0.10s;
+    }
+    
+    .gallery-item:hover .gallery-overlay span {
+      transform: translateY(0);
+    }
+    
+    /* ANIMACION DE FADE EN FILTROS */
+    .gallery-item.fade-out {
+      opacity: 0;
+      transform: scale(0.9);
+      pointer-events: none;
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .gallery-item.fade-in {
+      opacity: 1;
+      transform: scale(1);
+      pointer-events: auto;
+    }
+
+    /* LIGHTBOX MODAL */
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(18, 18, 18, 0.95);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition-normal);
+    }
+    
+    .lightbox.active {
+      display: flex;
+      opacity: 1;
+    }
+    
+    .lightbox-content {
+      position: relative;
+      max-width: 90vw;
+      max-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+      border: 3px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .lightbox-caption {
+      color: var(--white);
+      margin-top: 15px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-align: center;
+    }
+    
+    .lightbox-close {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      color: var(--white);
+      font-size: 2.25rem;
+      cursor: pointer;
+      background: transparent;
+      transition: color var(--transition-fast);
+    }
+    
+    .lightbox-close:hover {
+      color: var(--accent-orange);
+    }
+    
+    .lightbox-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--white);
+      font-size: 3rem;
+      cursor: pointer;
+      user-select: none;
+      background: transparent;
+      padding: 10px;
+      transition: color var(--transition-fast), transform var(--transition-fast);
+    }
+    
+    .lightbox-arrow:hover {
+      color: var(--accent-orange);
+    }
+    
+    .lightbox-arrow-left {
+      left: -80px;
+    }
+    
+    .lightbox-arrow-left:hover {
+      transform: translateY(-50%) scale(1.1);
+    }
+    
+    .lightbox-arrow-right {
+      right: -80px;
+    }
+    
+    .lightbox-arrow-right:hover {
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    /* RENOVATION PROCESS SECTION */
+    .process {
+      background-color: var(--light-bg);
+      position: relative;
+    }
+    
+    .process-timeline {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      margin-top: 50px;
+    }
+    
+    .process-timeline::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: 10%;
+      width: 80%;
+      height: 4px;
+      background-color: var(--border-color);
+      z-index: 1;
+    }
+    
+    .process-step {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .step-number {
+      width: 80px;
+      height: 80px;
+      background-color: var(--white);
+      border: 4px solid var(--border-color);
+      color: var(--medium-gray);
+      font-family: var(--font-headings);
+      font-size: 1.75rem;
+      font-weight: 800;
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      transition: all var(--transition-normal);
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .process-step:hover .step-number {
+      border-color: var(--accent-orange);
+      color: var(--accent-orange);
+      transform: scale(1.1);
+      box-shadow: 0 0 20px rgba(232, 101, 26, 0.2);
+    }
+    
+    .process-step.active-step .step-number {
+      border-color: var(--accent-orange);
+      background-color: var(--accent-orange);
+      color: var(--white);
+    }
+    
+    .process-step h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+    
+    .process-step p {
+      color: var(--medium-gray);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* TESTIMONIALS SECTION */
+    .testimonials {
+      background-color: var(--white);
+      overflow: hidden;
+    }
+    
+    .testimonial-carousel-container {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      padding: 0 60px;
+    }
+    
+    .testimonial-carousel {
+      position: relative;
+      height: 280px;
+    }
+    
+    .testimonial-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition-slow), visibility var(--transition-slow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    
+    .testimonial-slide.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .testimonial-stars {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 15px;
+    }
+    
+    .testimonial-text {
+      font-size: 1.25rem;
+      font-style: italic;
+      color: var(--dark-gray);
+      line-height: 1.8;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+    
+    .testimonial-author {
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+    
+    .testimonial-project {
+      font-size: 0.85rem;
+      color: var(--secondary-teal);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+    
+    .carousel-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      background-color: var(--light-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--dark-gray);
+      transition: all var(--transition-fast);
+      z-index: 10;
+    }
+    
+    .carousel-arrow:hover {
+      background-color: var(--accent-orange);
+      color: var(--white);
+      border-color: var(--accent-orange);
+    }
+    
+    .carousel-arrow-left {
+      left: 0;
+    }
+    
+    .carousel-arrow-right {
+      right: 0;
+    }
+    
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    
+    .carousel-dot {
+      width: 10px;
+      height: 10px;
+      background-color: var(--border-color);
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+    
+    .carousel-dot.active {
+      background-color: var(--accent-orange);
+      width: 24px;
+    }
+
+    /* FAQ ACCORDION SECTION */
+    .faq {
+      background-color: var(--light-bg);
+    }
+    
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .faq-item {
+      background-color: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
+    }
+    
+    .faq-item:hover {
+      box-shadow: var(--shadow-md);
+    }
+    
+    .faq-item.active {
+      border-color: var(--accent-orange);
+    }
+    
+    .faq-header {
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      gap: 20px;
+    }
+    
+    .faq-header h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--dark-gray);
+      transition: color var(--transition-fast);
+    }
+    
+    .faq-header:hover h3, .faq-item.active .faq-header h3 {
+      color: var(--accent-orange);
+    }
+    
+    .faq-icon {
+      font-size: 1.1rem;
+      color: var(--medium-gray);
+      transition: transform var(--transition-normal), color var(--transition-fast);
+    }
+    
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+      color: var(--accent-orange);
+    }
+    
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height var(--transition-normal) cubic-bezier(0, 1, 0, 1);
+    }
+    
+    .faq-content {
+      padding: 0 24px 24px 24px;
+      color: var(--medium-gray);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      border-top: 1px solid transparent;
+    }
+    
+    .faq-item.active .faq-body {
+      max-height: 1000px; /* Suficiente para el contenido */
+      transition: max-height var(--transition-normal) cubic-bezier(1, 0, 1, 0);
+    }
+
+    /* CONTACT SECTION (INFO + FORM) */
+    .contact {
+      background-color: var(--white);
+    }
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1.9fr;
+      gap: 50px;
+      align-items: start;
+    }
+    
+    .contact-info-column {
+      background-color: var(--dark-gray);
+      color: var(--white);
+      padding: 40px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      height: 100%;
+    }
+    
+    .contact-info-column h3 {
+      color: var(--white);
+      font-size: 1.75rem;
+      margin-bottom: 20px;
+    }
+    
+    .contact-info-column > p {
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 35px;
+    }
+    
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 35px;
+    }
+    
+    .contact-detail-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    
+    .detail-icon {
+      width: 44px;
+      height: 44px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-orange);
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+    
+    .detail-text h4 {
+      color: var(--white);
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+    
+    .detail-text p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9rem;
+    }
+    
+    .detail-text a:hover {
+      color: var(--accent-orange);
+    }
+    
+    .contact-socials {
+      display: flex;
+      gap: 12px;
+    }
+    
+    .social-link {
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.05);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 1.1rem;
+      transition: all var(--transition-fast);
+    }
+    
+    .social-link:hover {
+      background-color: var(--accent-orange);
+      color: var(--white);
+      transform: translateY(-3px);
+    }
+
+    /* FORMULARY STYLES */
+    .contact-form-column {
+      background-color: var(--white);
+      padding: 40px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+    
+    .contact-form-column h3 {
+      font-size: 1.75rem;
+      margin-bottom: 12px;
+    }
+    
+    .contact-form-column > p {
+      color: var(--medium-gray);
+      margin-bottom: 30px;
+    }
+    
+    .form-group {
+      margin-bottom: 24px;
+      position: relative;
+    }
+    
+    .form-label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--dark-gray);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .form-input {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      color: var(--dark-gray);
+      background-color: var(--light-bg);
+      transition: all var(--transition-fast);
+    }
+    
+    .form-input:focus {
+      border-color: var(--accent-orange);
+      background-color: var(--white);
+      box-shadow: 0 0 0 3px rgba(232, 101, 26, 0.1);
+    }
+    
+    .form-input.input-error {
+      border-color: var(--error-red);
+      background-color: #fff8f8;
+    }
+    
+    .form-input.input-error:focus {
+      box-shadow: 0 0 0 3px rgba(186, 26, 26, 0.1);
+    }
+    
+    .error-msg {
+      color: var(--error-red);
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-top: 6px;
+      display: none;
+    }
+    
+    .form-input.input-error + .error-msg {
+      display: block;
+    }
+    
+    textarea.form-input {
+      resize: vertical;
+      min-height: 120px;
+    }
+    
+    .btn-submit {
+      width: 100%;
+      padding: 1rem;
+      font-size: 1.05rem;
+      position: relative;
+    }
+    
+    .btn-submit:disabled {
+      background-color: #f38f56;
+      cursor: not-allowed;
+      box-shadow: none;
+      transform: none;
+    }
+    
+    .submit-text {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    /* SPINNER */
+    .spinner {
+      display: none;
+      width: 20px;
+      height: 20px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-top-color: var(--white);
+      border-radius: var(--radius-full);
+      animation: spin 0.8s linear infinite;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    .loading .spinner {
+      display: inline-block;
+    }
+    
+    .loading .submit-text {
+      opacity: 0.8;
+    }
+    
+    /* SUCCESS DIALOG CONTAINER */
+    .success-alert {
+      display: none;
+      background-color: #d1e7dd;
+      color: #0f5132;
+      border: 1px solid #badbcc;
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-bottom: 24px;
+      text-align: center;
+      font-weight: 600;
+      animation: fadeInUp 0.4s ease;
+    }
+    
+    .success-alert i {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+      display: block;
+      color: #198754;
+    }
+
+    /* FOOTER */
+    .footer {
+      background-color: var(--dark-gray);
+      color: var(--white);
+      padding: 60px 0 30px 0;
+      border-top: 4px solid var(--accent-orange);
+    }
+    
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+    
+    .footer-brand .logo {
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+    
+    .footer-brand p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    
+    .footer-column h4 {
+      color: var(--white);
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    
+    .footer-column h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 35px;
+      height: 2px;
+      background-color: var(--accent-orange);
+    }
+    
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9rem;
+      transition: color var(--transition-fast), padding-left var(--transition-fast);
+    }
+    
+    .footer-links a:hover {
+      color: var(--accent-orange);
+      padding-left: 6px;
+    }
+    
+    .footer-contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.9rem;
+    }
+    
+    .footer-contact-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    
+    .footer-contact-list i {
+      color: var(--accent-orange);
+      margin-top: 4px;
+    }
+    
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+    
+    .footer-legal-links {
+      display: flex;
+      gap: 20px;
+    }
+    
+    .footer-legal-links a:hover {
+      color: var(--white);
+    }
+
+    /* FLOAT BUTTON WHATSAPP */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background-color: #25D366;
+      color: var(--white);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      cursor: pointer;
+      animation: whatsappPulse 2s infinite;
+      transition: transform var(--transition-fast);
+    }
+    
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+    
+    /* TOOLTIP WHATSAPP */
+    .whatsapp-tooltip {
+      position: absolute;
+      right: 75px;
+      background-color: var(--dark-gray);
+      color: var(--white);
+      padding: 8px 14px;
+      border-radius: var(--radius-md);
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition-fast), visibility var(--transition-fast);
+      box-shadow: var(--shadow-md);
+      pointer-events: none;
+    }
+    
+    .whatsapp-tooltip::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: -6px;
+      transform: translateY(-50%) rotate(45deg);
+      width: 12px;
+      height: 12px;
+      background-color: var(--dark-gray);
+    }
+    
+    .whatsapp-float:hover .whatsapp-tooltip {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    @keyframes whatsappPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    /* FLOAT BUTTON BACK TO TOP */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      width: 50px;
+      height: 50px;
+      background-color: var(--accent-orange);
+      color: var(--white);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      box-shadow: 0 4px 10px rgba(232, 101, 26, 0.3);
+      z-index: 999;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition-normal), visibility var(--transition-normal), transform var(--transition-fast), background-color var(--transition-fast);
+    }
+    
+    .back-to-top.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background-color: var(--dark-gray);
+      transform: translateY(-5px);
+    }
+
+    /* SCROLL ANIMATION (REVEAL) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* RESPONSIVE LAYOUTS & BREAKPOINTS */
+    
+    /* TABLET: 768px a 1024px */
+    @media (min-width: 768px) and (max-width: 1024px) {
+      .hero h1 {
+        font-size: 3rem;
+      }
+      
+      .credibility-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+      }
+      
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .process-timeline::before {
+        top: 30px;
+      }
+      
+      .step-number {
+        width: 60px;
+        height: 60px;
+        font-size: 1.35rem;
+        margin-bottom: 16px;
+      }
+      
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .lightbox-arrow-left {
+        left: -40px;
+      }
+      
+      .lightbox-arrow-right {
+        right: -40px;
+      }
+    }
+    
+    /* MOVIL: Menos de 768px */
+    @media (max-width: 767px) {
+      html {
+        font-size: 14px;
+      }
+      
+      .section-padding {
+        padding: 50px 0;
+      }
+      
+      .section-title {
+        font-size: 1.85rem;
+      }
+      
+      /* Navigation Hamburger menu */
+      .hamburger {
+        display: block;
+        z-index: 1010;
+      }
+      
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background-color: var(--white);
+        box-shadow: -5px 0 25px rgba(0,0,0,0.15);
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 60px 40px;
+        gap: 30px;
+        transition: right var(--transition-normal);
+        z-index: 1005;
+      }
+      
+      .nav-menu.active {
+        right: 0;
+      }
+      
+      .nav-link {
+        color: var(--dark-gray);
+        font-size: 1.25rem;
+        width: 100%;
+      }
+      
+      .header .nav-link {
+        color: var(--dark-gray) !important;
+      }
+      
+      .header .logo {
+        color: var(--white);
+      }
+      
+      .header.header-scrolled .logo {
+        color: var(--dark-gray);
+      }
+      
+      /* En móvil, si la cabecera no tiene scroll pero el menú está abierto, se fuerza cambio de hamburguesa */
+      .nav-menu.active ~ .hamburger {
+        color: var(--dark-gray) !important;
+      }
+      
+      /* Hero alignment */
+      .hero {
+        padding-top: 100px;
+        text-align: center;
+      }
+      
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .hero h1 {
+        font-size: 2.25rem;
+      }
+      
+      .hero-btns {
+        justify-content: center;
+        width: 100%;
+      }
+      
+      .hero-btns .btn {
+        width: 100%;
+      }
+      
+      .hero-trust-indicators {
+        justify-content: center;
+        gap: 20px;
+      }
+      
+      /* Credibility */
+      .credibility-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      
+      .counter-number {
+        font-size: 2.75rem;
+      }
+      
+      /* Services Grid 1 Column */
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .service-card {
+        padding: 30px 20px;
+      }
+      
+      /* Projects Gallery Grid 1 Column */
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      /* Process Vertical Timeline */
+      .process-timeline {
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 30px;
+      }
+      
+      .process-timeline::before {
+        left: 40px;
+        top: 0;
+        width: 4px;
+        height: 100%;
+      }
+      
+      .process-step {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+        padding: 0;
+        gap: 20px;
+      }
+      
+      .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.25rem;
+        margin-bottom: 0;
+        flex-shrink: 0;
+      }
+      
+      /* Testimonials */
+      .testimonial-carousel-container {
+        padding: 0 10px;
+      }
+      
+      .testimonial-carousel {
+        height: 380px; /* Mas espacio para el texto apilado */
+      }
+      
+      .testimonial-text {
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+      
+      .carousel-arrow {
+        display: none; /* Ocultar flechas en móvil para dar espacio */
+      }
+      
+      /* FAQ structure */
+      .faq-header {
+        padding: 16px;
+      }
+      
+      .faq-content {
+        padding: 0 16px 16px 16px;
+      }
+      
+      /* Contact Form above details */
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .contact-form-column {
+        order: 1; /* Form encima */
+        padding: 30px 20px;
+      }
+      
+      .contact-info-column {
+        order: 2; /* Info abajo */
+        padding: 30px 20px;
+      }
+      
+      /* Footer */
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      /* Float buttons */
+      .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 1.75rem;
+      }
+      
+      .whatsapp-tooltip {
+        display: none; /* Desactivar tooltip hover en móvil */
+      }
+      
+      .back-to-top {
+        bottom: 20px;
+        left: 20px;
+        width: 44px;
+        height: 44px;
+      }
+      
+      /* Lightbox navigation in mobile */
+      .lightbox-arrow {
+        font-size: 2rem;
+      }
+      
+      .lightbox-arrow-left {
+        left: -15px;
+        background-color: rgba(0,0,0,0.5);
+        border-radius: var(--radius-full);
+      }
+      
+      .lightbox-arrow-right {
+        right: -15px;
+        background-color: rgba(0,0,0,0.5);
+        border-radius: var(--radius-full);
+      }
+      
+      .lightbox-close {
+        top: -40px;
+        right: 10px;
+      }
+    }
+
+    /* Keyframe Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#top" class="logo">
+        <i class="fa-solid fa-helmet-safety"></i> REFORMA CASA
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#galeria" class="nav-link">Proyectos</a></li>
+        <li><a href="#proceso" class="nav-link">Proceso</a></li>
+        <li><a href="#faq" class="nav-link">Preguntas</a></li>
+        <li><a href="#contacto" class="nav-link btn btn-primary nav-cta-btn" id="nav-cta">Pedir presupuesto gratis</a></li>
+      </ul>
+      
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars" id="hamburger-icon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-content reveal">
+        <h1>Transformamos tu casa en el <span>hogar de tus sueños</span></h1>
+        <p>Expertos en reformas integrales, cocinas y baños en Elda y Alicante. Presupuestos detallados, plazos garantizados por contrato y acabados premium sin sorpresas.</p>
+        <div class="hero-btns">
+          <a href="#contacto" class="btn btn-primary" id="hero-cta-primary"><i class="fa-solid fa-file-signature"></i> Solicitar presupuesto gratis</a>
+          <a href="#galeria" class="btn btn-secondary btn-light" id="hero-cta-secondary"><i class="fa-solid fa-images"></i> Ver proyectos</a>
+        </div>
+        
+        <div class="hero-trust-indicators">
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fa-solid fa-star" style="color: var(--gold);"></i>
+            </div>
+            <div class="trust-item-text">
+              <span>5.0/5 Estrellas</span>
+              <span>Opiniones en Google</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="trust-item-text">
+              <span>Garantía de 10 Años</span>
+              <span>Por escrito en contrato</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <div class="trust-item-text">
+              <span>Plazos Asegurados</span>
+              <span>Con penalizaciones por retraso</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDIBILITY STRIP (COUNTERS) -->
+  <section class="credibility" id="credibilidad">
+    <div class="container">
+      <div class="credibility-grid">
+        <div class="counter-item">
+          <div class="counter-number" data-target="15">0</div>
+          <div class="counter-label">Años de Experiencia</div>
+        </div>
+        <div class="counter-item">
+          <div class="counter-number" data-target="420">0</div>
+          <div class="counter-label">Proyectos Entregados</div>
+        </div>
+        <div class="counter-item">
+          <div class="counter-number" data-target="98">0</div>
+          <div class="counter-label">% Clientes Satisfechos</div>
+        </div>
+        <div class="counter-item">
+          <div class="counter-number" data-target="18">0</div>
+          <div class="counter-label">Especialistas Propios</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services section-padding" id="servicios">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <h2 class="section-title">Nuestros Servicios de Reformas</h2>
+        <p class="section-subtitle">Realizamos proyectos a medida de alta calidad, adaptándonos a tus necesidades y garantizando un resultado impecable.</p>
+      </div>
+      
+      <div class="services-grid">
+        <!-- Servicio 1 -->
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-house-chimney-crack"></i>
+          </div>
+          <h3>Reformas Integrales</h3>
+          <p>Rediseñamos por completo tu vivienda. Renovación de instalaciones, tabiquería, pavimentos y optimización de espacios para crear un hogar eficiente y moderno.</p>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Servicio 2 -->
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-kitchen-set"></i>
+          </div>
+          <h3>Reformas de Cocinas</h3>
+          <p>La cocina es el corazón del hogar. Creamos cocinas de diseño funcionales, con islas modernas, encimeras resistentes y materiales fáciles de mantener.</p>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Servicio 3 -->
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-bath"></i>
+          </div>
+          <h3>Reformas de Baños</h3>
+          <p>Actualiza tu baño en un oasis de relajación. Cambiamos tu bañera por plato de ducha de resina, colocamos mamparas seguras y grifería termostática de diseño.</p>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        
+        <!-- Servicio 4 -->
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fa-solid fa-tree"></i>
+          </div>
+          <h3>Exteriores y Terrazas</h3>
+          <p>Aprovecha el sol alicantino. Diseñamos terrazas de áticos, reformas de porches, pavimentos de piscina y zonas de jardín con barbacoa a medida.</p>
+          <a href="#contacto" class="service-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS GALLERY -->
+  <section class="gallery section-padding" id="galeria">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <h2 class="section-title">Galería de Proyectos Realizados</h2>
+        <p class="section-subtitle">Descubre una selección de nuestros últimos proyectos finalizados con éxito en Elda y Alicante.</p>
+      </div>
+      
+      <!-- Filters -->
+      <div class="gallery-filters reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="cocinas">Cocinas</button>
+        <button class="filter-btn" data-filter="banos">Baños</button>
+        <button class="filter-btn" data-filter="integrales">Integrales</button>
+        <button class="filter-btn" data-filter="exteriores">Exteriores</button>
+      </div>
+      
+      <!-- Grid -->
+      <div class="gallery-grid">
+        <!-- Item 1 (Cocinas) -->
+        <div class="gallery-item reveal" data-category="cocinas">
+          <img src="assets/kitchen_modern.png" alt="Cocina moderna con isla luminosa" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Cocina Nórdica</h4>
+            <span>Cocinas</span>
+          </div>
+        </div>
+        
+        <!-- Item 2 (Baños) -->
+        <div class="gallery-item reveal" data-category="banos">
+          <img src="assets/bathroom_minimal.png" alt="Baño minimalista de microcemento" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Baño de Cemento y Acero</h4>
+            <span>Baños</span>
+          </div>
+        </div>
+        
+        <!-- Item 3 (Integrales) -->
+        <div class="gallery-item reveal" data-category="integrales">
+          <img src="assets/integral_living.png" alt="Salón comedor de concepto abierto" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Salón Concepto Abierto</h4>
+            <span>Integrales</span>
+          </div>
+        </div>
+        
+        <!-- Item 4 (Exteriores) -->
+        <div class="gallery-item reveal" data-category="exteriores">
+          <img src="assets/exterior_terrace.png" alt="Ático con tarima de madera e iluminación nocturna" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Ático con Iluminación LED</h4>
+            <span>Exteriores</span>
+          </div>
+        </div>
+        
+        <!-- Item 5 (Cocinas) -->
+        <div class="gallery-item reveal" data-category="cocinas">
+          <img src="assets/kitchen_rustic.png" alt="Cocina rústica contemporánea con madera" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Cocina Verde Rústica</h4>
+            <span>Cocinas</span>
+          </div>
+        </div>
+        
+        <!-- Item 6 (Baños) -->
+        <div class="gallery-item reveal" data-category="banos">
+          <img src="assets/bathroom_metro.png" alt="Baño moderno con azulejo tipo metro" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Baño Clásico y Dorado</h4>
+            <span>Baños</span>
+          </div>
+        </div>
+        
+        <!-- Item 7 (Integrales) -->
+        <div class="gallery-item reveal" data-category="integrales">
+          <img src="assets/integral_bedroom.png" alt="Dormitorio principal con vestidor de cristal" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Dormitorio Master Suite</h4>
+            <span>Integrales</span>
+          </div>
+        </div>
+        
+        <!-- Item 8 (Exteriores) -->
+        <div class="gallery-item reveal" data-category="exteriores">
+          <img src="assets/exterior_patio.png" alt="Patio ajardinado con pergola y zona barbacoa" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Patio con Pérgola e Hiedra</h4>
+            <span>Exteriores</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL STRUCTURE -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close">&times;</button>
+      <button class="lightbox-arrow lightbox-arrow-left" id="lightbox-prev">&#10094;</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+      <button class="lightbox-arrow lightbox-arrow-right" id="lightbox-next">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- PROCESS OF REFORM SECTION -->
+  <section class="process section-padding" id="proceso">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <h2 class="section-title">Nuestro Proceso de Trabajo</h2>
+        <p class="section-subtitle">Te acompañamos de principio a fin, asegurando un proceso transparente, organizado y sin dolores de cabeza.</p>
+      </div>
+      
+      <div class="process-timeline">
+        <!-- Paso 1 -->
+        <div class="process-step active-step reveal">
+          <div class="step-number">1</div>
+          <h3>1. Visita y Medición</h3>
+          <p>Visitamos tu vivienda en Elda o Alicante sin compromiso. Evaluamos el estado, tomamos medidas exactas y captamos tus ideas.</p>
+        </div>
+        
+        <!-- Paso 2 -->
+        <div class="process-step reveal">
+          <div class="step-number">2</div>
+          <h3>2. Diseño y Presupuesto</h3>
+          <p>Te presentamos una propuesta de distribución 3D y un presupuesto completamente detallado, partida por partida.</p>
+        </div>
+        
+        <!-- Paso 3 -->
+        <div class="process-step reveal">
+          <div class="step-number">3</div>
+          <h3>3. Ejecución de Obra</h3>
+          <p>Realizamos la obra coordinando todos los gremios. Un jefe de obra exclusivo supervisará todo para cumplir los plazos acordados.</p>
+        </div>
+        
+        <!-- Paso 4 -->
+        <div class="process-step reveal">
+          <div class="step-number">4</div>
+          <h3>4. Entrega e Inspección</h3>
+          <p>Limpieza profunda profesional del espacio y entrega de llaves. Revisamos juntos cada detalle para dar paso a la garantía.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (CAROUSEL) -->
+  <section class="testimonials section-padding" id="testimonios">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <h2 class="section-title">Qué Opinan Nuestros Clientes</h2>
+        <p class="section-subtitle">La satisfacción de quienes ya disfrutan de su nuevo hogar es nuestro mayor aval.</p>
+      </div>
+      
+      <div class="testimonial-carousel-container reveal">
+        <!-- Arrow Left -->
+        <button class="carousel-arrow carousel-arrow-left" id="testimonial-prev">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        
+        <!-- Slides -->
+        <div class="testimonial-carousel" id="testimonial-carousel">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Hicimos la reforma integral de nuestro piso en Elda y no podemos estar más contentos. Cumplieron con el plazo de entrega pactado al día exacto, y el jefe de obra estuvo pendiente de todo. ¡Altamente recomendables!"</p>
+            <div class="testimonial-author">María Jesús Gómez</div>
+            <div class="testimonial-project">Reforma Integral en Elda</div>
+          </div>
+          
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Reformaron nuestra cocina con isla y fue una experiencia fantástica. Nos asesoraron en el diseño 3D y nos ayudaron a optimizar el espacio. Los acabados de los muebles son espectaculares."</p>
+            <div class="testimonial-author">Carlos Martínez</div>
+            <div class="testimonial-project">Reforma de Cocina en Alicante</div>
+          </div>
+          
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Cambiaron la bañera vieja de mi madre por un plato de ducha extraplano y reformaron todo el baño en solo 4 días. Muy limpios, profesionales y atentos con las personas mayores. Una tranquilidad total."</p>
+            <div class="testimonial-author">Laura Sanjuán</div>
+            <div class="testimonial-project">Reforma de Baño en Elda</div>
+          </div>
+          
+          <!-- Slide 4 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"La reforma del porche y la terraza exterior del chalet quedó preciosa. Una ejecución impecable. Resuelven cualquier imprevisto rápidamente sin cambiar el presupuesto inicial."</p>
+            <div class="testimonial-author">Andrés Pastor</div>
+            <div class="testimonial-project">Reforma de Exterior en Elda</div>
+          </div>
+        </div>
+        
+        <!-- Arrow Right -->
+        <button class="carousel-arrow carousel-arrow-right" id="testimonial-next">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        
+        <!-- Indicator Dots -->
+        <div class="carousel-dots" id="carousel-dots">
+          <span class="carousel-dot active" data-slide="0"></span>
+          <span class="carousel-dot" data-slide="1"></span>
+          <span class="carousel-dot" data-slide="2"></span>
+          <span class="carousel-dot" data-slide="3"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION SECTION -->
+  <section class="faq section-padding" id="faq">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <p class="section-subtitle">Resolvemos tus dudas habituales antes de comenzar con el proyecto de tu reforma.</p>
+      </div>
+      
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3>¿Cuánto se tarda en hacer una reforma integral?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              El tiempo promedio de una reforma integral para una vivienda estándar de unos 90m² oscila entre 8 y 12 semanas. En nuestro presupuesto inicial te entregamos un plan de obra con fechas cerradas de inicio y entrega que garantizamos por contrato bajo penalización.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3>¿El presupuesto final puede tener costes sorpresa?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              No. Nuestro lema es la transparencia total. Redactamos presupuestos minuciosos especificando marcas, calidades y mediciones reales. El precio cerrado estipulado por contrato solo varía si tú decides realizar un cambio en el diseño o en los materiales durante el transcurso de la obra.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3>¿Os encargáis de gestionar las licencias de obra?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              Sí, nos encargamos de toda la gestión burocrática. Solicitamos la licencia de obra menor o mayor en el Ayuntamiento de Elda, Petrer, Alicante u otras localidades, preparamos las tasas e incluso redactamos los proyectos técnicos visados por arquitectos si la reforma lo requiere.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 4 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3>¿Qué tipo de garantía ofrecéis en vuestros proyectos?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              Ofrecemos una garantía total de 10 años por escrito en todos los elementos estructurales y de instalaciones, superando ampliamente la garantía mínima exigida por ley. Queremos que disfrutes de tu hogar con absoluta tranquilidad a largo plazo.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 5 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3>¿Es necesario abandonar la casa durante la reforma?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            <div class="faq-content">
+              Para reformas parciales de baño o cocina no es necesario. Sin embargo, para reformas integrales es altamente recomendable mudarse temporalmente, ya que la desconexión de servicios de agua/luz y el polvo de los derribos dificultan enormemente la habitabilidad del inmueble.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION (INFO + FORM) -->
+  <section class="contact section-padding" id="contacto">
+    <div class="container">
+      <div class="section-title-wrapper reveal">
+        <h2 class="section-title">Pide Presupuesto Gratis y Sin Compromiso</h2>
+        <p class="section-subtitle">Completa el formulario y uno de nuestros asesores técnicos te contactará para agendar una visita gratuita en Elda o provincia.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Info Column -->
+        <div class="contact-info-column reveal">
+          <h3>Hablemos de tu proyecto</h3>
+          <p>Estamos listos para hacer realidad la reforma que tienes en mente. Ponte en contacto con nosotros por cualquiera de estas vías o visítanos.</p>
+          
+          <div class="contact-details">
+            <!-- Item 1 -->
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="detail-text">
+                <h4>Nuestra Oficina</h4>
+                <p>Calle Gran Avenida, 45, 03600 Elda (Alicante)</p>
+              </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="detail-text">
+                <h4>Teléfono de Contacto</h4>
+                <p><a href="tel:+34965380022">965 38 00 22</a> / <a href="tel:+34655478119">655 47 81 19</a></p>
+              </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="detail-text">
+                <h4>Correo Electrónico</h4>
+                <p><a href="mailto:info@reformacasaelda.com">info@reformacasaelda.com</a></p>
+              </div>
+            </div>
+            
+            <!-- Item 4 -->
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="detail-text">
+                <h4>Horario de Atención</h4>
+                <p>Lunes a Viernes: 9:00 - 14:00 y 16:00 - 19:30</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact-socials">
+            <a href="https://www.facebook.com/reformacasaelda" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/reformacasaelda" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.pinterest.es/reformacasa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="https://www.houzz.es/pro/reformacasa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Houzz"><i class="fa-brands fa-houzz"></i></a>
+          </div>
+        </div>
+        
+        <!-- Form Column -->
+        <div class="contact-form-column reveal">
+          <div class="success-alert" id="success-alert">
+            <i class="fa-solid fa-circle-check"></i>
+            ¡Gracias! Te llamamos en menos de 24 horas.
+          </div>
+          
+          <h3>Solicitud de Presupuesto</h3>
+          <p>Cuéntanos brevemente qué reforma deseas realizar.</p>
+          
+          <form id="lead-form" novalidate>
+            <!-- Nombre -->
+            <div class="form-group">
+              <label for="nombre" class="form-label">Nombre Completo *</label>
+              <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Ej. Juan Pérez Escudero" required>
+              <div class="error-msg" id="error-nombre">Por favor, escribe tu nombre completo.</div>
+            </div>
+            
+            <!-- Telefono -->
+            <div class="form-group">
+              <label for="telefono" class="form-label">Teléfono de contacto *</label>
+              <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="Ej. 655478119" required>
+              <div class="error-msg" id="error-telefono">Escribe un teléfono válido (entre 9 y 12 dígitos).</div>
+            </div>
+            
+            <!-- Mensaje -->
+            <div class="form-group">
+              <label for="mensaje" class="form-label">Detalles de la reforma *</label>
+              <textarea id="mensaje" name="mensaje" class="form-input" placeholder="Ej. Quiero reformar la cocina integral y cambiar los azulejos de un baño..." required></textarea>
+              <div class="error-msg" id="error-mensaje">Por favor, explícanos un poco tu idea para poder orientarte.</div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+              <span class="submit-text"><i class="fa-solid fa-paper-plane"></i> Enviar Solicitud</span>
+              <span class="spinner"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#top" class="logo">
+            <i class="fa-solid fa-helmet-safety"></i> REFORMA CASA
+          </a>
+          <p>Especialistas en reformas residenciales premium en la comarca del Medio Vinalopó. Ofrecemos soluciones integrales llave en mano con acabados impecables y total seriedad.</p>
+          <p>&copy; 2026 Reforma Casa S.L. Todos los derechos reservados.</p>
+        </div>
+        
+        <!-- Links column 1 -->
+        <div class="footer-column">
+          <h4>Secciones</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Proyectos</a></li>
+            <li><a href="#proceso">Nuestro Proceso</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+        
+        <!-- Links column 2 -->
+        <div class="footer-column">
+          <h4>Reformas</h4>
+          <ul class="footer-links">
+            <li><a href="#contacto">Reformas Integrales</a></li>
+            <li><a href="#contacto">Cocinas Modernas</a></li>
+            <li><a href="#contacto">Baños con Encanto</a></li>
+            <li><a href="#contacto">Fachadas y Porches</a></li>
+            <li><a href="#contacto">Instalaciones Eléctricas</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact column -->
+        <div class="footer-column">
+          <h4>Contacto Elda</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Calle Gran Avenida, 45, 03600 Elda (Alicante)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>965 38 00 22 / 655 47 81 19</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>info@reformacasaelda.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>
+          Diseñado para el máximo rendimiento y conversión.
+        </div>
+        <div class="footer-legal-links">
+          <a href="#">Aviso Legal</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Política de Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/34655478119?text=Hola,%20me%20gustaría%20solicitar%20un%20presupuesto%20para%20una%20reforma." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Escríbenos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¡Escríbenos por WhatsApp!</span>
+  </a>
+
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      
+      /* ==========================================================================
+         1. STICKY HEADER & SCROLL BEHAVIOR
+         ========================================================================== */
+      const header = document.getElementById('header');
+      const backToTopBtn = document.getElementById('back-to-top');
+      
+      window.addEventListener('scroll', () => {
+        // Sticky navigation color/shadow change
+        if (window.scrollY > 80) {
+          header.classList.add('header-scrolled');
+        } else {
+          header.classList.remove('header-scrolled');
+        }
+        
+        // Back to top button visibility
+        if (window.scrollY > 400) {
+          backToTopBtn.classList.add('active');
+        } else {
+          backToTopBtn.classList.remove('active');
+        }
+      });
+      
+      // Smooth scroll back to top when button clicked
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+
+      /* ==========================================================================
+         2. MOBILE HAMBURGER MENU
+         ========================================================================== */
+      const hamburgerBtn = document.getElementById('hamburger-btn');
+      const hamburgerIcon = document.getElementById('hamburger-icon');
+      const navMenu = document.getElementById('nav-menu');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      function toggleMenu() {
+        navMenu.classList.toggle('active');
+        const isOpen = navMenu.classList.contains('active');
+        if (isOpen) {
+          hamburgerIcon.className = 'fa-solid fa-xmark';
+        } else {
+          hamburgerIcon.className = 'fa-solid fa-bars';
+        }
+      }
+      
+      hamburgerBtn.addEventListener('click', toggleMenu);
+      
+      // Close mobile menu when clicking nav links
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (navMenu.classList.contains('active')) {
+            toggleMenu();
+          }
+        });
+      });
+
+      /* ==========================================================================
+         3. NAVIGATION BUTTON SPECIAL BEHAVIOR
+         ========================================================================== */
+      const navCtaBtn = document.getElementById('nav-cta');
+      const heroCtaPrimary = document.getElementById('hero-cta-primary');
+      const heroCtaSecondary = document.getElementById('hero-cta-secondary');
+      
+      // Nav CTA focuses first form input
+      navCtaBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const contactSection = document.getElementById('contacto');
+        contactSection.scrollIntoView({ behavior: 'smooth' });
+        
+        // Focus first field after scroll animation finishes
+        setTimeout(() => {
+          document.getElementById('nombre').focus();
+        }, 800);
+      });
+
+      // Hero CTAs smooth scrolling manually
+      heroCtaPrimary.addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      heroCtaSecondary.addEventListener('click', (e) => {
+        e.preventDefault();
+        document.getElementById('galeria').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      /* ==========================================================================
+         4. GALLERY FILTER & ANIMATION
+         ========================================================================== */
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Toggle active class on buttons
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          
+          const filterValue = btn.getAttribute('data-filter');
+          
+          galleryItems.forEach(item => {
+            const category = item.getAttribute('data-category');
+            
+            if (filterValue === 'all' || category === filterValue) {
+              item.classList.remove('fade-out');
+              item.classList.add('fade-in');
+            } else {
+              item.classList.remove('fade-in');
+              item.classList.add('fade-out');
+            }
+          });
+        });
+      });
+
+      /* ==========================================================================
+         5. GALLERY LIGHTBOX MODAL
+         ========================================================================== */
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+      
+      let currentActiveIndex = 0;
+      let visibleGalleryItems = [];
+
+      // Get current visible (filtered) items in gallery
+      function updateVisibleItems() {
+        visibleGalleryItems = Array.from(galleryItems).filter(item => !item.classList.contains('fade-out'));
+      }
+      
+      // Open Lightbox
+      galleryItems.forEach(item => {
+        item.addEventListener('click', () => {
+          updateVisibleItems();
+          currentActiveIndex = visibleGalleryItems.indexOf(item);
+          openLightbox(item);
+        });
+      });
+      
+      function openLightbox(item) {
+        const img = item.querySelector('img');
+        const title = item.querySelector('h4').textContent;
+        const category = item.querySelector('span').textContent;
+        
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = `${title} (${category})`;
+        
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden'; // Stop scrolling background
+      }
+      
+      function closeLightbox() {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = 'auto'; // Re-enable scrolling
+      }
+      
+      // Navigation inside Lightbox
+      function navigateLightbox(direction) {
+        updateVisibleItems();
+        if (visibleGalleryItems.length === 0) return;
+        
+        currentActiveIndex += direction;
+        
+        // Loop carousel bounds
+        if (currentActiveIndex >= visibleGalleryItems.length) {
+          currentActiveIndex = 0;
+        } else if (currentActiveIndex < 0) {
+          currentActiveIndex = visibleGalleryItems.length - 1;
+        }
+        
+        const nextItem = visibleGalleryItems[currentActiveIndex];
+        openLightbox(nextItem);
+      }
+      
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxPrev.addEventListener('click', () => navigateLightbox(-1));
+      lightboxNext.addEventListener('click', () => navigateLightbox(1));
+      
+      // Close when clicking outside image
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+      
+      // Keyboard Navigation
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('active')) return;
+        
+        if (e.key === 'Escape') {
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          navigateLightbox(-1);
+        } else if (e.key === 'ArrowRight') {
+          navigateLightbox(1);
+        }
+      });
+
+      /* ==========================================================================
+         6. TESTIMONIALS CAROUSEL
+         ========================================================================== */
+      const slides = document.querySelectorAll('.testimonial-slide');
+      const dots = document.querySelectorAll('.carousel-dot');
+      const prevBtn = document.getElementById('testimonial-prev');
+      const nextBtn = document.getElementById('testimonial-next');
+      const carouselContainer = document.getElementById('testimonial-carousel').parentElement;
+      
+      let slideIndex = 0;
+      let slideInterval;
+      const slideDuration = 5000; // 5 seconds
+      
+      function showSlide(index) {
+        // Range check
+        if (index >= slides.length) slideIndex = 0;
+        else if (index < 0) slideIndex = slides.length - 1;
+        else slideIndex = index;
+        
+        // Toggle slide active states
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+        
+        slides[slideIndex].classList.add('active');
+        dots[slideIndex].classList.add('active');
+      }
+      
+      function startSlideShow() {
+        slideInterval = setInterval(() => {
+          showSlide(slideIndex + 1);
+        }, slideDuration);
+      }
+      
+      function stopSlideShow() {
+        clearInterval(slideInterval);
+      }
+      
+      // Arrows
+      prevBtn.addEventListener('click', () => {
+        showSlide(slideIndex - 1);
+      });
+      
+      nextBtn.addEventListener('click', () => {
+        showSlide(slideIndex + 1);
+      });
+      
+      // Dots
+      dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+          const index = parseInt(dot.getAttribute('data-slide'));
+          showSlide(index);
+        });
+      });
+      
+      // Hover Pause
+      carouselContainer.addEventListener('mouseenter', stopSlideShow);
+      carouselContainer.addEventListener('mouseleave', startSlideShow);
+      
+      // Initialize
+      showSlide(0);
+      startSlideShow();
+
+      /* ==========================================================================
+         7. FAQ ACCORDION
+         ========================================================================== */
+      const faqHeaders = document.querySelectorAll('.faq-header');
+      
+      faqHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+          const item = header.parentElement;
+          const body = item.querySelector('.faq-body');
+          const isActive = item.classList.contains('active');
+          
+          // Close all FAQ items
+          document.querySelectorAll('.faq-item').forEach(otherItem => {
+            otherItem.classList.remove('active');
+            otherItem.querySelector('.faq-body').style.maxHeight = null;
+          });
+          
+          // Open target FAQ if it wasn't already active
+          if (!isActive) {
+            item.classList.add('active');
+            // set height using scrollHeight to animate correctly
+            body.style.maxHeight = body.scrollHeight + 'px';
+          }
+        });
+      });
+
+      /* ==========================================================================
+         8. REAL-TIME CONTACT FORM VALIDATION & SUBMISSION
+         ========================================================================== */
+      const form = document.getElementById('lead-form');
+      const nombreInput = document.getElementById('nombre');
+      const telefonoInput = document.getElementById('telefono');
+      const mensajeInput = document.getElementById('mensaje');
+      const submitBtn = document.getElementById('submit-btn');
+      const successAlert = document.getElementById('success-alert');
+      
+      // Real-time validation functions
+      function validateNombre() {
+        const val = nombreInput.value.trim();
+        if (val === '') {
+          nombreInput.classList.add('input-error');
+          return false;
+        } else {
+          nombreInput.classList.remove('input-error');
+          return true;
+        }
+      }
+      
+      function validateTelefono() {
+        const val = telefonoInput.value.trim();
+        const phoneRegex = /^\d{9,12}$/;
+        if (!phoneRegex.test(val)) {
+          telefonoInput.classList.add('input-error');
+          return false;
+        } else {
+          telefonoInput.classList.remove('input-error');
+          return true;
+        }
+      }
+      
+      function validateMensaje() {
+        const val = mensajeInput.value.trim();
+        if (val === '') {
+          mensajeInput.classList.add('input-error');
+          return false;
+        } else {
+          mensajeInput.classList.remove('input-error');
+          return true;
+        }
+      }
+      
+      // Event listeners for real-time validation
+      nombreInput.addEventListener('input', validateNombre);
+      telefonoInput.addEventListener('input', validateTelefono);
+      mensajeInput.addEventListener('input', validateMensaje);
+      
+      nombreInput.addEventListener('blur', validateNombre);
+      telefonoInput.addEventListener('blur', validateTelefono);
+      mensajeInput.addEventListener('blur', validateMensaje);
+      
+      // Form Submission
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Trigger all validations
+        const isNombreValid = validateNombre();
+        const isTelefonoValid = validateTelefono();
+        const isMensajeValid = validateMensaje();
+        
+        if (isNombreValid && isTelefonoValid && isMensajeValid) {
+          // Disable form elements & start spinner loading state
+          submitBtn.disabled = true;
+          submitBtn.classList.add('loading');
+          nombreInput.disabled = true;
+          telefonoInput.disabled = true;
+          mensajeInput.disabled = true;
+          
+          // Wait 1.5 seconds to simulate server request
+          setTimeout(() => {
+            // Restore loading state
+            submitBtn.classList.remove('loading');
+            submitBtn.disabled = false;
+            
+            // Enable inputs
+            nombreInput.disabled = false;
+            telefonoInput.disabled = false;
+            mensajeInput.disabled = false;
+            
+            // Clear fields
+            form.reset();
+            
+            // Remove error classes (if any were hanging on)
+            nombreInput.classList.remove('input-error');
+            telefonoInput.classList.remove('input-error');
+            mensajeInput.classList.remove('input-error');
+            
+            // Show Success Message
+            successAlert.style.display = 'block';
+            successAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+              successAlert.style.display = 'none';
+            }, 6000);
+            
+          }, 1500);
+        } else {
+          // Focus the first invalid field
+          if (!isNombreValid) {
+            nombreInput.focus();
+          } else if (!isTelefonoValid) {
+            telefonoInput.focus();
+          } else if (!isMensajeValid) {
+            mensajeInput.focus();
+          }
+        }
+      });
+
+      /* ==========================================================================
+         9. INTERSECTION OBSERVER FOR SCROLL ANIMATIONS & COUNTERS
+         ========================================================================== */
+      
+      // Animation fade-in + slide-up on Scroll
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target); // Stop tracking after it animates
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px' // Trigger slightly before element fits the screen
+      });
+      
+      revealElements.forEach(el => {
+        revealObserver.observe(el);
+      });
+      
+      // Counter Animation
+      const counterNumbers = document.querySelectorAll('.counter-number');
+      let countersStarted = false;
+      
+      function runCounters() {
+        counterNumbers.forEach(counter => {
+          const target = parseInt(counter.getAttribute('data-target'));
+          const duration = 2000; // 2 seconds animation
+          const stepTime = Math.max(Math.floor(duration / target), 15);
+          let current = 0;
+          
+          // Animate counting
+          const timer = setInterval(() => {
+            current += Math.ceil(target / (duration / stepTime));
+            if (current >= target) {
+              counter.textContent = target + (target === 98 ? '%' : (target === 15 ? '+' : '+'));
+              clearInterval(timer);
+            } else {
+              counter.textContent = current;
+            }
+          }, stepTime);
+        });
+      }
+      
+      const credibilitySection = document.getElementById('credibilidad');
+      
+      const credibilityObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !countersStarted) {
+            countersStarted = true;
+            runCounters();
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.3
+      });
+      
+      credibilityObserver.observe(credibilitySection);
+
+      /* ==========================================================================
+         10. REVEAL PASSIVE ACCENT HOVER IN THE WORK PROCESS
+         ========================================================================== */
+      const processSteps = document.querySelectorAll('.process-step');
+      
+      processSteps.forEach((step, idx) => {
+        step.addEventListener('mouseenter', () => {
+          processSteps.forEach(s => s.classList.remove('active-step'));
+          step.classList.add('active-step');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
